@@ -48,6 +48,16 @@ dependencies {
     implementation(libs.androidx.lifecycle.viewmodel.ktx)
     implementation(libs.androidx.navigation.fragment.ktx)
     implementation(libs.androidx.navigation.ui.ktx)
+
+    // Retrofit Core
+    implementation(libs.retrofit.core)
+    // OkHttp Client
+    implementation(libs.okhttp.client)
+    // Convertisseur Gson (pour le JSON)
+    implementation(libs.retrofit.converter.gson)
+    // Intercepteur de log (pour le DÉBOGAGE uniquement)
+    debugImplementation(libs.okhttp.logging.interceptor)
+
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)

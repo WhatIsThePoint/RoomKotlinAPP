@@ -1,11 +1,31 @@
 package com.isetr.menufragapp.data
 
+import com.google.gson.annotations.SerializedName
+
 /**
  * Modèle de données pour un étudiant.
- * Utilise 'data class' pour obtenir automatiquement des méthodes utiles comme equals() et copy().
+ * Adapté pour correspondre à la structure JSON de l'API
  */
 data class Etudiant(
+    @SerializedName("cin")
     val identifiant: String,
+
+    @SerializedName("filiere")
     val classe: String,
-    val email: String
+
+    @SerializedName("email")
+    val email: String,
+
+    // Champs supplémentaires selon l'API
+    @SerializedName("nom")
+    val nom: String? = null,
+
+    @SerializedName("prenom")
+    val prenom: String? = null,
+
+    @SerializedName("dateNaissance")
+    val dateNaissance: String? = null,
+
+    @SerializedName("id")
+    val id: Long? = null
 )
