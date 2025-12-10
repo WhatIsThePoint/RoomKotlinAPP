@@ -18,7 +18,9 @@
         tools:layout="@layout/fragment_ajout_etudiant" >
         <action
             android:id="@+id/action_nav_ajout_etudiant_to_nav_liste_etudiants"
-            app:destination="@id/nav_liste_etudiants" />
+            app:destination="@id/nav_liste_etudiants"
+            app:popUpTo="@id/nav_ajout_etudiant"
+            app:popUpToInclusive="true" />
     </fragment>
 
     <fragment

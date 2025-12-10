@@ -1,6 +1,7 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
+    id("kotlin-kapt")
 }
 
 android {
@@ -57,6 +58,11 @@ dependencies {
     implementation(libs.retrofit.converter.gson)
     // Intercepteur de log (pour le DÉBOGAGE uniquement)
     debugImplementation(libs.okhttp.logging.interceptor)
+
+    // Room Database
+    implementation(libs.room.runtime)
+    implementation(libs.room.ktx)
+    kapt(libs.room.compiler)
 
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
